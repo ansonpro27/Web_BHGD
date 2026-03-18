@@ -1,0 +1,168 @@
+﻿@model Web_BHGD.Models.Order
+@using Microsoft.AspNetCore.Identity
+@using System.Globalization
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Thanh toán";
+
+    var cartItems = ViewBag.CartItems as List<Web_BHGD.Models.CartItem> ?? new();
+    var totalAmount = ViewBag.TotalAmount != null ? (decimal)ViewBag.TotalAmount : cartItems.Sum(x => x.Price * x.Quantity);
+
+    var currentUser = await UserManager.GetUserAsync(User);
+}
+
+@if (!cartItems.Any())
+{
+    <div class="alert alert-warning mt-4">
+        Giỏ hàng trống — không thể thanh toán.
+    </div>
+    return;
+}
+
+<section class="py-5">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Thanh toán</h2>
+
+        <div class="row g-4">
+
+            <!-- FORM -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+
+                        <form asp-action="Checkout" method="post" id="checkout-form">
+                            <input type="hidden" id="isQrPaymentComplete" name="isQrPaymentComplete" value="false" />
+
+                            <div class="mb-3">
+                                <label>Họ tên</label>
+                                <input name="CustomerName" class="form-control" value="@currentUser?.FullName" />
+                            </div>
+
+                            <div class="mb-3">
+                                <label>SĐT</label>
+                                <input name="CustomerPhone" class="form-control" value="@currentUser?.PhoneNumber" />
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Email</label>
+                                <input name="CustomerEmail" class="form-control" value="@User.Identity?.Name" />
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Địa chỉ</label>
+                                <input name="ShippingAddress" class="form-control" value="@currentUser?.Address" />
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Phương thức</label>
+                                <select name="PaymentMethod" id="PaymentMethod" class="form-select">
+                                    <option value="COD">COD</option>
+                                    <option value="Bank">Ngân hàng</option>
+                                    <option value="MoMo">MoMo</option>
+                                </select>
+                            </div>
+
+                            <!-- 🔥 NÚT ĐÚNG -->
+                            <button type="button" id="btnCheckout" class="btn btn-warning w-100">
+                                Đặt hàng
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- GIỎ -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+
+                        <h4>Chi tiết giỏ hàng</h4>
+
+                        <table class="table">
+                            <tbody>
+                                @foreach (var item in cartItems)
+                                {
+                                    <tr>
+                                        <td>@item.Name</td>
+                                        <td>@item.Price.ToString("#,##0")₫</td>
+                                        <td>x @item.Quantity</td>
+                                        <td class="text-danger fw-bold">
+                                            @((item.Price * item.Quantity).ToString("#,##0"))₫
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="3" class="text-end fw-bold">Tổng cộng</td>
+                                    <td class="text-danger fw-bold">
+                                        @totalAmount.ToString("#,##0")₫
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+@await Html.PartialAsync("_QRPopup")
+
+@section Scripts {
+    <script>
+        $(function () {
+
+            const totalAmount = parseInt("@totalAmount");
+            const modal = new bootstrap.Modal(document.getElementById('qrPaymentModal'));
+
+            const paymentData = {
+                Bank: {
+                    qr: '/images/slider/qr_bank_son1.jpg',
+                    logo: '/images/logovcb.png',
+                    acc: '062203006868',
+                    name: 'BÙI HỮU AN SƠN',
+                    bank: 'MB Bank'
+                },
+                MoMo: {
+                    qr: '/images/slider/qr_momo_son1.jpg',
+                    logo: '/images/logomomo.png',
+                    acc: '0379446967',
+                    name: 'BÙI HỮU AN SƠN',
+                    bank: 'MoMo'
+                }
+            };
+
+            $("#btnCheckout").on("click", function () {
+                const method = $("#PaymentMethod").val();
+
+                if (method === "Bank" || method === "MoMo") {
+                    const d = paymentData[method];
+
+                    $("#qr-code-image").attr("src", d.qr);
+                    $("#payment-logo").attr("src", d.logo);
+                    $("#account-number").text(d.acc);
+                    $("#account-name").text(d.name);
+                    $("#bank-name").text(d.bank);
+                    $("#amount-display").text(totalAmount.toLocaleString("vi-VN") + "₫");
+
+                    modal.show();
+                } else {
+                    $("#checkout-form").submit(); // COD
+                }
+            });
+
+            $(".complete-payment").on("click", function () {
+                $("#isQrPaymentComplete").val("true");
+                modal.hide();
+                $("#checkout-form").submit();
+            });
+
+        });
+    </script>
+}

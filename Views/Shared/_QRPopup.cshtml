@@ -1,0 +1,48 @@
+﻿<div class="modal fade" id="qrPaymentModal" tabindex="-1" aria-labelledby="qrPaymentLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content shadow-lg border-0" style="border-radius: 14px;">
+
+            <!-- HEADER -->
+            <div class="modal-header" style="background-color: #ff6200; color: white; border-radius: 14px 14px 0 0;">
+                <img id="payment-logo" src="" class="me-2" style="width:40px;" />
+                <h5 class="modal-title fw-bold" id="qrPaymentLabel">Thanh toán bằng mã QR</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- BODY -->
+            <div class="modal-body">
+
+                <div class="text-center mb-3">
+                    <img id="qr-code-image" src="" class="rounded shadow" style="width:250px;" />
+                    <div id="amount-display" class="fw-bold fs-3 mt-3" style="color:#ff6200;"></div>
+                </div>
+
+                <p class="text-center text-muted">
+                    Vui lòng quét mã QR bằng ứng dụng ngân hàng để thanh toán.
+                </p>
+
+                <!-- THÔNG TIN THANH TOÁN -->
+                <div class="p-3 rounded" style="background:#fff7ef; border:1px solid #ffd7ba;">
+                    <p><strong>Số tài khoản:</strong> <span id="account-number"></span></p>
+                    <p><strong>Tên tài khoản:</strong> <span id="account-name"></span></p>
+                    <p><strong>Ngân hàng:</strong> <span id="bank-name"></span></p>
+                </div>
+
+            </div>
+
+            <!-- FOOTER -->
+            <div class="modal-footer" style="border-top:none; padding: 15px 20px;">
+                <button type="button" class="btn" data-bs-dismiss="modal"
+                        style="background:#6c757d; color:white; border-radius:6px; padding:8px 16px;">
+                    Hủy
+                </button>
+
+                <button type="button" class="btn complete-payment"
+                        style="background:#ff6200; color:white; border-radius:6px; padding:8px 16px;">
+                    Xác nhận thanh toán
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>

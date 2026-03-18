@@ -1,0 +1,200 @@
+﻿@model IEnumerable<Web_BHGD.Models.ChatMessage>
+
+@{
+    ViewData["Title"] = "Chat hỗ trợ khách hàng";
+    string userId = ViewBag.UserId as string;
+}
+
+<style>
+    .chat-container {
+        display: flex;
+        flex-direction: column;
+        height: calc(100vh - 60px);
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid #e5e5e5;
+    }
+
+    /* HEADER */
+    .chat-header {
+        background: #ff6200;
+        color: white;
+        padding: 10px 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 600;
+    }
+
+    .back-admin {
+        background: rgba(255,255,255,0.25);
+        color: #fff;
+        padding: 6px 14px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+        .back-admin:hover {
+            background: rgba(255,255,255,0.4);
+            color: #fff;
+        }
+
+    .chat-title {
+        flex: 1;
+        text-align: center;
+    }
+
+    /* BODY */
+    .chat-body {
+        flex: 1;
+        overflow-y: auto;
+        padding: 16px;
+        background: #f5f5f5;
+    }
+
+    .bubble-user {
+        background: #dbeafe;
+        padding: 10px 14px;
+        border-radius: 12px;
+        margin-bottom: 8px;
+        max-width: 70%;
+    }
+
+    .bubble-admin {
+        background: #ffe4cc;
+        padding: 10px 14px;
+        border-radius: 12px;
+        margin-bottom: 8px;
+        max-width: 70%;
+        margin-left: auto;
+    }
+
+    /* FOOTER */
+    .chat-footer {
+        display: flex;
+        gap: 8px;
+        padding: 10px;
+        border-top: 1px solid #ddd;
+        background: #fff;
+    }
+
+        .chat-footer input {
+            flex: 1;
+            padding: 8px;
+        }
+
+        .chat-footer button {
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+</style>
+
+<div class="chat-container">
+
+    <!-- HEADER -->
+    <div class="chat-header">
+        <a href="@Url.Action("Index", "Support", new { area = "Admin" })"
+           class="back-admin">
+            ← Quay về danh sách hỗ trợ
+        </a>
+
+        <span class="chat-title">
+            💬 Chat với khách: @userId
+        </span>
+    </div>
+
+    <!-- BODY -->
+    <div class="chat-body" id="chat-box">
+        @foreach (var m in Model)
+        {
+            if (m.IsAdmin)
+            {
+                <div class="bubble-admin">@m.Message</div>
+            }
+            else
+            {
+                <div class="bubble-user">@m.Message</div>
+            }
+        }
+    </div>
+
+    <!-- FOOTER -->
+    <div class="chat-footer">
+        <input id="adminMsg"
+               type="text"
+               placeholder="Nhập tin nhắn..." />
+
+        <button type="button" id="btnAI">🤖 AI</button>
+        <button type="button" id="btnSend">Gửi</button>
+    </div>
+
+</div>
+
+<input type="hidden" id="chat-user-id" value="@userId" />
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.5/signalr.min.js"></script>
+
+<script>
+    const chatUserId = document.getElementById("chat-user-id").value;
+    const box = document.getElementById("chat-box");
+    const adminMsg = document.getElementById("adminMsg");
+    const btnSend = document.getElementById("btnSend");
+    const btnAI = document.getElementById("btnAI");
+
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/chathub?userId=" + chatUserId)
+        .withAutomaticReconnect()
+        .build();
+
+    connection.on("addNewMessage", (user, message, isAdmin) => {
+        const div = document.createElement("div");
+        div.className = isAdmin ? "bubble-admin" : "bubble-user";
+        div.innerText = message;
+        box.appendChild(div);
+        box.scrollTop = box.scrollHeight;
+    });
+
+    connection.start();
+
+    // ===== FIX 100% LỖI BẤM GỬI =====
+    btnSend.addEventListener("click", () => {
+        const msg = adminMsg.value.trim();
+        if (!msg) return;
+
+        connection.invoke("Send", chatUserId, "Admin", msg, true);
+        adminMsg.value = "";
+    });
+
+    adminMsg.addEventListener("keydown", e => {
+        if (e.key === "Enter") {
+            e.preventDefault();
+            btnSend.click();
+        }
+    });
+
+    // ===== AI =====
+    btnAI.addEventListener("click", async () => {
+        const q = adminMsg.value.trim();
+        if (!q) return alert("Nhập nội dung cho AI");
+
+        const thinking = document.createElement("div");
+        thinking.className = "bubble-admin";
+        thinking.innerText = "🤖 AI đang trả lời...";
+        box.appendChild(thinking);
+        box.scrollTop = box.scrollHeight;
+
+        try {
+            const res = await fetch(`/api/ai/chat?q=${encodeURIComponent(q)}`);
+            const aiText = await res.text();
+            box.removeChild(thinking);
+            connection.invoke("Send", chatUserId, "Admin", aiText, true);
+        } catch {
+            box.removeChild(thinking);
+            alert("Lỗi AI");
+        }
+    });
+</script>

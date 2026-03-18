@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:services\\aiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\wwwroot\\css\\popup.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:wwwroot\\css\\popup.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\wwwroot\\invoices\\invoice.tex||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:wwwroot\\invoices\\invoice.tex||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\areas\\admin\\views\\newfolder\\.editorconfig||{68B46364-D378-42F2-9E72-37D86C5F4468}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:areas\\admin\\views\\newfolder\\.editorconfig||{68B46364-D378-42F2-9E72-37D86C5F4468}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|c:\\users\\buihu\\downloads\\web_bhgd\\web_bhgd\\web_bhgd\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8DE9C51-AA44-40B1-8365-F16C87C07962}|Web_BHGD.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:31:12.951Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Views\\ShoppingCart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\ShoppingCart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Views\\ShoppingCart\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\ShoppingCart\\Checkout.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAswKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-22T08:44:29.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "popup.css",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\wwwroot\\css\\popup.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\popup.css",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\wwwroot\\css\\popup.css",
+              "RelativeToolTip": "wwwroot\\css\\popup.css",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-22T08:39:20.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T08:39:40.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFUDAAAAAAAAAAAAAEIBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-21T08:00:39.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Invoice.tex",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\wwwroot\\invoices\\Invoice.tex",
+              "RelativeDocumentMoniker": "wwwroot\\invoices\\Invoice.tex",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\wwwroot\\invoices\\Invoice.tex",
+              "RelativeToolTip": "wwwroot\\invoices\\Invoice.tex",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-20T11:26:14.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:07:25.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T09:46:03.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwCoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:15:55.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T09:48:15.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:42:32.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Admin\\Views\\NewFolder\\.editorconfig",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\NewFolder\\.editorconfig",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Admin\\Views\\NewFolder\\.editorconfig",
+              "RelativeToolTip": "Areas\\Admin\\Views\\NewFolder\\.editorconfig",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-13T10:48:34.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T10:50:44.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T09:43:36.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T09:32:36.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AiService.cs",
+              "DocumentMoniker": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Services\\AiService.cs",
+              "RelativeDocumentMoniker": "Services\\AiService.cs",
+              "ToolTip": "C:\\Users\\buihu\\Downloads\\Web_BHGD\\Web_BHGD\\Web_BHGD\\Services\\AiService.cs",
+              "RelativeToolTip": "Services\\AiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:49:00.335Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 98,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

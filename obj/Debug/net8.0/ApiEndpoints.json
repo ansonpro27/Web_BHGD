@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "Web_BHGD.Controllers.AiController",
+    "Method": "TestAi",
+    "RelativePath": "api/ai/chat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "q",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Web_BHGD.Controllers.TestController",
+    "Method": "TestAi",
+    "RelativePath": "api/test-ai",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "q",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
